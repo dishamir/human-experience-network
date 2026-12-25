@@ -59,4 +59,20 @@ Please do not submit private stories or identifiable personal information about 
 
 ## License
 
-No license has been selected yet. Until a license is added, the repository contents are not granted an explicit open-source reuse license.
+This repository uses **two complementary licenses**, depending on the type of material:
+
+### Research content and documentation — CC BY 4.0
+
+Unless otherwise stated, the README, research papers, conceptual models, diagrams, discussion materials, and other non-software documentation are licensed under the **Creative Commons Attribution 4.0 International (CC BY 4.0)** license. You may share and adapt these materials, including commercially, provided you give appropriate credit, link to the license, and indicate whether changes were made.
+
+See [LICENSE-CONTENT](LICENSE-CONTENT) or read the [full CC BY 4.0 legal code](https://creativecommons.org/licenses/by/4.0/legalcode).
+
+### Software and source code — MIT
+
+Software source code in this repository, including code added to `src/` and simulation or utility scripts, is licensed under the **MIT License**.
+
+See [LICENSE](LICENSE).
+
+### Scope and third-party materials
+
+The MIT License applies to software code; CC BY 4.0 applies to the repository's original non-software research and documentation materials unless a file states otherwise. Third-party materials, quotations, trademarks, logos, and content with separate notices are not relicensed by these terms and remain subject to their own licenses or applicable rights. When reusing research content, retain attribution and identify modifications. The project name and branding are not granted as trademarks by either license.
