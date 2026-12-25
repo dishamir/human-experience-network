@@ -1,0 +1,33 @@
+# Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Unless a file or section states otherwise, the documentation and other
+non-software research materials in this repository are licensed under the
+Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+This includes, for example, the research proposals, explanatory text,
+conceptual models, diagrams, and other documentation in `paper/`,
+`model/`, `discussion/`, and `references/`, as well as the repository
+README.
+
+You are free to share and adapt these materials for any purpose, including
+commercial purposes, provided that you:
+
+- give appropriate credit to the creator(s);
+- provide a link to the license;
+- indicate whether changes were made; and
+- do not imply endorsement by the creator(s).
+
+You may do so in any reasonable manner, but not in any way that suggests the
+licensor endorses you or your use.
+
+The license does not apply to software source code, which is licensed
+separately under the MIT License in the `LICENSE` file. It also does not
+automatically apply to third-party materials, quotations, trademarks, logos,
+or other content identified as belonging to someone else. Such materials
+remain subject to their own terms and applicable rights.
+
+Full legal text:
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+License summary:
+https://creativecommons.org/licenses/by/4.0/
